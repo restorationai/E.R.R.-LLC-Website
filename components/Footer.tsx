@@ -105,15 +105,10 @@ const Footer: React.FC<FooterProps> = ({ onOpenQuote, onNavigate }) => {
 
           <div>
             <h5 className="font-black uppercase text-sm tracking-[0.25em] mb-8 border-b-2 border-navy border-opacity-10 pb-2 inline-block whitespace-nowrap">Hours</h5>
-            <ul className="space-y-3 text-[11px] font-black uppercase tracking-widest opacity-80">
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Sun:</span> <span className="text-[#ff0000] ml-4">Closed</span></li>
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Mon:</span> <span className="ml-4">8am - 5pm</span></li>
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Tue:</span> <span className="ml-4">8am - 5pm</span></li>
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Wed:</span> <span className="ml-4">8am - 5pm</span></li>
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Thu:</span> <span className="ml-4">8am - 5pm</span></li>
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Fri:</span> <span className="ml-4">8am - 5pm</span></li>
-              <li className="flex justify-between items-center whitespace-nowrap"><span>Sat:</span> <span className="text-[#ff0000] ml-4">Closed</span></li>
-            </ul>
+            <div className="flex flex-col gap-2">
+              <p className="text-2xl font-black uppercase italic tracking-tighter text-[#ff0000]">Open 24/7</p>
+              <p className="text-[10px] font-black uppercase tracking-widest opacity-60">Emergency Response Anytime</p>
+            </div>
           </div>
         </div>
 

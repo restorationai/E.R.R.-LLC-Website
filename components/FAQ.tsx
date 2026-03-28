@@ -57,7 +57,7 @@ const FAQ: React.FC = () => {
 
           <div className="lg:col-span-4 hidden lg:block">
             <div className="rounded-lg overflow-hidden border-4 border-white border-opacity-10 shadow-2xl h-full transform hover:scale-[1.02] transition-transform duration-500">
-              <img src="https://picsum.photos/id/126/600/800" alt="Restoration site" className="w-full h-full object-cover" />
+              <img src="https://lh3.googleusercontent.com/d/1YNiaD7l_s1Q9R2lNiGZNMRQwNohWWUUX" alt="Restoration site" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
             </div>
           </div>
         </div>

@@ -71,7 +71,7 @@ const ContactPage: React.FC = () => {
                 CONTACT US FOR A FREE QUOTE
               </h2>
               <p className="text-xl text-gray-600 font-medium leading-relaxed">
-                Contact us by filling in the form or by using any of the methods below and we'll get back to you within 24 hours.
+                We are available 24/7 for all your restoration needs. Contact us by filling in the form or by using any of the methods below and we'll respond immediately.
               </p>
               
               {/* Desktop Only Buttons in this column */}

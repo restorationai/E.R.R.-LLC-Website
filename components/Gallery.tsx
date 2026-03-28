@@ -10,14 +10,18 @@ interface GalleryProps {
 const Gallery: React.FC<GalleryProps> = ({ onNavigate }) => {
   // Using 8 of the provided images for the home section as requested
   const photos = [
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d4aee7406e3b31ecee.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d4971000afead5f954.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d47b947f9739ead60b.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d47b947f06c9ead609.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d40708e4ef462e89fb.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d4d017c39071f7fe55.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d45f9399221fa04b6c.jpeg",
-    "https://storage.googleapis.com/msgsndr/Tx5eKisj3Xluq1SeZKe3/media/698679d4aee7407fbd31ecef.jpeg",
+    "https://lh3.googleusercontent.com/d/1udNR40KsVWvP_DzFjGj2RrxYORmKkm-u",
+    "https://lh3.googleusercontent.com/d/1vN6rOdkkJpQmq6G5PV41XmRYREeE2q_o",
+    "https://lh3.googleusercontent.com/d/1OExXT-LT7tWDA-NUsF2lXe27Qp1NH0zO",
+    "https://lh3.googleusercontent.com/d/194OV8i9wP2eUCTmB3pgYHBXnrcY-GOOB",
+    "https://lh3.googleusercontent.com/d/1OtmQy73HNUUhjFCy2ZZWtxc8w4K73L5P",
+    "https://lh3.googleusercontent.com/d/1Gk65nuF5pTyTuruwklIM0Li5c8j8SjFE",
+    "https://lh3.googleusercontent.com/d/18Hm0ajMLlXQmcJMhbd6TNMuPCBRYbSzO",
+    "https://lh3.googleusercontent.com/d/1dq1-H-4JBILfZkAtq99eyoQMf0V1Ci2B",
+    "https://lh3.googleusercontent.com/d/1UDIbpoIQEizrntLQlTKy3HSIaxpjSsJW",
+    "https://lh3.googleusercontent.com/d/1GjzJWZGBrPl9tuirY52cVlpZIv2TjZ1h",
+    "https://lh3.googleusercontent.com/d/1NGxTUl0SdhaxqaY1uQTPdeWaRo0Yq483",
+    "https://lh3.googleusercontent.com/d/1gAUfDM14H_fKMfcmH0y7nPAyP0dWvjIF",
   ];
 
   return (
@@ -42,7 +46,12 @@ const Gallery: React.FC<GalleryProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {photos.map((src, i) => (
             <div key={i} className="overflow-hidden rounded-sm border-2 border-white border-opacity-10 group shadow-lg aspect-square">
-              <img src={src} alt={`Restoration project ${i+1}`} className="w-full h-full object-cover transition-all duration-700 hover:scale-105" />
+              <img 
+                src={src} 
+                alt={`Restoration project ${i+1}`} 
+                className="w-full h-full object-cover transition-all duration-700 hover:scale-105" 
+                referrerPolicy="no-referrer"
+              />
             </div>
           ))}
         </div>
